@@ -1,0 +1,76 @@
+
+c:\Users\wonu\git\the_full_web_api>if "Windows_NT" == "Windows_NT" setlocal
+
+c:\Users\wonu\git\the_full_web_api>set DIRNAME=c:\Users\wonu\git\the_full_web_api\ 
+
+c:\Users\wonu\git\the_full_web_api>if "c:\Users\wonu\git\the_full_web_api\" == "" set DIRNAME=. 
+
+c:\Users\wonu\git\the_full_web_api>set APP_BASE_NAME=gradlew 
+
+c:\Users\wonu\git\the_full_web_api>set APP_HOME=c:\Users\wonu\git\the_full_web_api\ 
+
+c:\Users\wonu\git\the_full_web_api>for %i in ("c:\Users\wonu\git\the_full_web_api\") do set APP_HOME=%~fi 
+
+c:\Users\wonu\git\the_full_web_api>set APP_HOME=c:\Users\wonu\git\the_full_web_api\ 
+
+c:\Users\wonu\git\the_full_web_api>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+c:\Users\wonu\git\the_full_web_api>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+c:\Users\wonu\git\the_full_web_api>set JAVA_EXE=java.exe 
+
+c:\Users\wonu\git\the_full_web_api>java.exe -version  1>NUL 2>&1 
+
+c:\Users\wonu\git\the_full_web_api>if 0 EQU 0 goto execute 
+
+c:\Users\wonu\git\the_full_web_api>set CLASSPATH= 
+
+c:\Users\wonu\git\the_full_web_api>"java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "" -jar "c:\Users\wonu\git\the_full_web_api\\gradle\wrapper\gradle-wrapper.jar" --console=plain bootRun 
+Starting a Gradle Daemon, 3 busy and 1 incompatible and 1 stopped Daemons could not be reused, use --status for details
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :resolveMainClassName UP-TO-DATE
+
+> Task :bootRun
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2026-03-06T16:33:03.532+09:00  INFO 18876 --- [the_full_web_api] [           main] c.t.webapi.TheFullWebApiApplication      : Starting TheFullWebApiApplication using Java 17.0.15 with PID 18876 (C:\Users\wonu\git\the_full_web_api\build\classes\java\main started by wonu in C:\Users\wonu\git\the_full_web_api)
+2026-03-06T16:33:03.537+09:00  INFO 18876 --- [the_full_web_api] [           main] c.t.webapi.TheFullWebApiApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-03-06T16:33:03.538+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.s.boot.SpringApplication               : Loading source class com.thefull.webapi.TheFullWebApiApplication
+2026-03-06T16:33:03.639+09:00 DEBUG 18876 --- [the_full_web_api] [           main] ConfigServletWebServerApplicationContext : Refreshing org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@1115ec15
+2026-03-06T16:33:05.234+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.m.s.mapper.ClassPathMapperScanner      : Identified candidate component class: file [C:\Users\wonu\git\the_full_web_api\build\classes\java\main\com\thefull\webapi\mapper\ContactInquiryMapper.class]
+2026-03-06T16:33:05.235+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.m.s.mapper.ClassPathMapperScanner      : Identified candidate component class: file [C:\Users\wonu\git\the_full_web_api\build\classes\java\main\com\thefull\webapi\mapper\PromotionMapper.class]
+2026-03-06T16:33:05.237+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.m.s.mapper.ClassPathMapperScanner      : Creating MapperFactoryBean with name 'contactInquiryMapper' and 'com.thefull.webapi.mapper.ContactInquiryMapper' mapperInterface
+2026-03-06T16:33:05.239+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.m.s.mapper.ClassPathMapperScanner      : Enabling autowire by type for MapperFactoryBean with name 'contactInquiryMapper'.
+2026-03-06T16:33:05.241+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.m.s.mapper.ClassPathMapperScanner      : Creating MapperFactoryBean with name 'promotionMapper' and 'com.thefull.webapi.mapper.PromotionMapper' mapperInterface
+2026-03-06T16:33:05.242+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.m.s.mapper.ClassPathMapperScanner      : Enabling autowire by type for MapperFactoryBean with name 'promotionMapper'.
+2026-03-06T16:33:06.187+09:00 DEBUG 18876 --- [the_full_web_api] [           main] .s.b.w.e.t.TomcatServletWebServerFactory : Code archive: C:\Users\wonu\.gradle\caches\modules-2\files-2.1\org.springframework.boot\spring-boot\3.5.4\a6fedec8de3c937fc7ea9dd47340bdee29c94af\spring-boot-3.5.4.jar
+2026-03-06T16:33:06.188+09:00 DEBUG 18876 --- [the_full_web_api] [           main] .s.b.w.e.t.TomcatServletWebServerFactory : Code archive: C:\Users\wonu\.gradle\caches\modules-2\files-2.1\org.springframework.boot\spring-boot\3.5.4\a6fedec8de3c937fc7ea9dd47340bdee29c94af\spring-boot-3.5.4.jar
+2026-03-06T16:33:06.189+09:00 DEBUG 18876 --- [the_full_web_api] [           main] .s.b.w.e.t.TomcatServletWebServerFactory : None of the document roots [src/main/webapp, public, static] point to a directory and will be ignored.
+2026-03-06T16:33:06.243+09:00  INFO 18876 --- [the_full_web_api] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-03-06T16:33:06.275+09:00  INFO 18876 --- [the_full_web_api] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-06T16:33:06.276+09:00  INFO 18876 --- [the_full_web_api] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2026-03-06T16:33:06.439+09:00  INFO 18876 --- [the_full_web_api] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-06T16:33:06.440+09:00 DEBUG 18876 --- [the_full_web_api] [           main] w.s.c.ServletWebServerApplicationContext : Published root WebApplicationContext as ServletContext attribute with name [org.springframework.web.context.WebApplicationContext.ROOT]
+2026-03-06T16:33:06.442+09:00  INFO 18876 --- [the_full_web_api] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2803 ms
+2026-03-06T16:33:06.472+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.s.b.w.s.ServletContextInitializerBeans : Mapping filters: characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105
+2026-03-06T16:33:06.472+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.s.b.w.s.ServletContextInitializerBeans : Mapping servlets: dispatcherServlet urls=[/]
+2026-03-06T16:33:06.521+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.s.b.w.s.f.OrderedRequestContextFilter  : Filter 'requestContextFilter' configured for use
+2026-03-06T16:33:06.528+09:00 DEBUG 18876 --- [the_full_web_api] [           main] s.b.w.s.f.OrderedCharacterEncodingFilter : Filter 'characterEncodingFilter' configured for use
+2026-03-06T16:33:06.528+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.s.b.w.s.f.OrderedFormContentFilter     : Filter 'formContentFilter' configured for use
+2026-03-06T16:33:07.066+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.mybatis.spring.SqlSessionFactoryBean   : Parsed mapper file: 'file [C:\Users\wonu\git\the_full_web_api\build\resources\main\mybatis-mapper\ContactInquiryMapper.xml]'
+2026-03-06T16:33:07.089+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.mybatis.spring.SqlSessionFactoryBean   : Parsed mapper file: 'file [C:\Users\wonu\git\the_full_web_api\build\resources\main\mybatis-mapper\PromotionMapper.xml]'
+2026-03-06T16:33:07.117+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.s.jdbc.datasource.DataSourceUtils      : Fetching JDBC Connection from DataSource
+2026-03-06T16:33:07.119+09:00  INFO 18876 --- [the_full_web_api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-06T16:33:07.834+09:00  INFO 18876 --- [the_full_web_api] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@56cfe6be
+2026-03-06T16:33:07.839+09:00  INFO 18876 --- [the_full_web_api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-06T16:33:07.847+09:00 DEBUG 18876 --- [the_full_web_api] [           main] o.s.jdbc.datasource.init.ScriptUtils     : Executing SQL script from file [C:\Users\wonu\git\the_full_web_api\build\resources\main\schema.sql]
